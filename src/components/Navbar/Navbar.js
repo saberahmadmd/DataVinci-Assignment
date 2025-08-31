@@ -45,7 +45,6 @@ const Navbar = () => {
     setActiveTab(tabName);
     setMenuOpen(false);
 
-    // Navigate to the appropriate route
     switch (tabName) {
       case "Shop":
         navigate("/");
@@ -79,22 +78,18 @@ const Navbar = () => {
   const handleSearchClick = () => {
     setSearchOpen(!searchOpen);
     if (searchOpen && searchQuery) {
-      // Perform search action here
       console.log("Searching for:", searchQuery);
-      // You can navigate to search results page or filter products
     }
   };
 
   const handleSearchChange = (e) => {
     setSearchQuery(e.target.value);
-    // You can add live search functionality here
   };
 
   const handleSearchSubmit = (e) => {
     e.preventDefault();
     if (searchQuery) {
       console.log("Search submitted:", searchQuery);
-      // Navigate to search results or perform search
       setSearchOpen(false);
     }
   };
@@ -111,7 +106,6 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
-      {/* Mobile Hamburger and Logo */}
       <div className="navbar-mobile">
         <button className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
           ☰
@@ -125,7 +119,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Desktop Logo */}
       <div className="navbar-desktop-logo" onClick={handleLogoClick}>
         <img
           src="/images/mainBrand.png"
@@ -134,7 +127,6 @@ const Navbar = () => {
         />
       </div>
 
-      {/* Navigation Links */}
       <ul className={`nav-links ${menuOpen ? "open" : ""}`}>
         {["Which Manuka is for me?", "Shop", "Explore", "About", "Rewards", "Contact"].map((item) => (
           <li
@@ -147,7 +139,6 @@ const Navbar = () => {
         ))}
       </ul>
 
-      {/* Icons */}
       <div className="navbar-right">
         <div className={`search-container ${searchOpen ? "open" : ""}`}>
           {searchOpen && (
