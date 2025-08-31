@@ -1,0 +1,145 @@
+.account {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.account h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.auth-form-container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.auth-form {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-group {
+  flex: 1;
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.auth-submit {
+  background-color: #d4a017;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.auth-switch {
+  text-align: center;
+  color: #666;
+}
+
+.auth-switch span {
+  color: #d4a017;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.account-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.account-sidebar {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.account-menu {
+  background: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.menu-item {
+  padding: 1rem;
+  cursor: pointer;
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+  background-color: #f0f0f0;
+}
+
+.menu-item.active {
+  background-color: #d4a017;
+  color: white;
+  font-weight: bold;
+}
+
+.account-main {
+  flex: 1;
+}
+
+.account-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.stat-card {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.stat-card h3 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .account-content {
+    flex-direction: column;
+  }
+
+  .account-sidebar {
+    width: 100%;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}

@@ -1,0 +1,117 @@
+.which-manuka {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.which-manuka h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.honey-guide {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.honey-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background: #fff;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.honey-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.honey-header h3 {
+  color: #d4a017;
+  margin-bottom: 0.5rem;
+}
+
+.honey-header h4 {
+  color: #333;
+  margin-top: 0;
+}
+
+.best-for h5 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.best-for ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.best-for li {
+  color: #666;
+  margin-bottom: 0.3rem;
+}
+
+.view-products-btn {
+  background-color: #d4a017;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.view-products-btn:hover {
+  background-color: #b3870f;
+}
+
+.guide-footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.guide-footer h2 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.quiz-btn {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 1rem;
+  transition: background-color 0.2s;
+}
+
+.quiz-btn:hover {
+  background-color: #555;
+}
+
+@media (min-width: 768px) {
+  .honey-guide {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .honey-guide {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

@@ -1,0 +1,564 @@
+.product-container {
+  display: flex;
+  gap: 3rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.product-left,
+.product-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.product-image-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.main-product-image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nav-arrow {
+  background: #f5f5f5;
+  border: 1px solid #d4d4d4;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.nav-arrow:hover {
+  background: #e8e8e8;
+}
+
+/* UMF Scale Section */
+.umf-scale-section,
+.taste-profile-section {
+  margin-top: 2rem;
+  padding: 1rem 0;
+}
+
+.umf-scale-section h4,
+.taste-profile-section h4 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.umf-scale {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.umf-item {
+  padding: 0.5rem 0.8rem;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.taste-profiles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.taste-item {
+  padding: 0.5rem 0.8rem;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.product-right h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.product-ratings {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.product-ratings h2 {
+  font-size: 1.5rem;
+  color: #555;
+  font-weight: bold;
+  margin: 0;
+}
+
+.product-right h4 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.info-trigger {
+  color: #0066cc;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.info-trigger:hover {
+  text-decoration: underline;
+}
+
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 1.5rem 0;
+}
+
+.product-description h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.product-description p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Brands Section */
+.brands-section {
+  margin: 1.5rem 0;
+}
+
+.brands-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.brand-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  padding: 0.5rem;
+  background: white;
+}
+
+/* Variant Options */
+.variant-section {
+  margin: 1.5rem 0;
+}
+
+.variant-options {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.variant-option {
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  text-align: center;
+}
+
+.variant-option.selected {
+  border-color: #333;
+  background: #f9f9f9;
+  font-weight: bold;
+}
+
+.variant-option:hover {
+  border-color: #999;
+}
+
+/* Thumbnail Gallery */
+.thumbnail-section {
+  margin: 1.5rem 0;
+}
+
+.thumbnail-gallery {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.thumbnail {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.thumbnail:hover {
+  border-color: #999;
+}
+
+.thumbnail.active {
+  border-color: #333;
+}
+
+/* Payment Section */
+.payment-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.payment-grid-item {
+  padding: 1rem;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.payment-grid-item.selected {
+  border-color: #333;
+  background: #f9f9f9;
+}
+
+.payment-grid-item:hover {
+  border-color: #999;
+}
+
+.payment-type {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.payment-price {
+  font-weight: bold;
+  color: #333;
+}
+
+.subscription-info {
+  color: #0066cc;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.subscription-info:hover {
+  text-decoration: underline;
+}
+
+/* Quantity Section */
+.quantity-section {
+  margin: 1.5rem 0;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.quantity-btn {
+  background: #f5f5f5;
+  border: 1px solid #d4d4d4;
+  border-radius: 4px;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background 0.2s ease;
+}
+
+.quantity-btn:hover {
+  background: #e8e8e8;
+}
+
+.quantity-value {
+  font-size: 1.2rem;
+  font-weight: bold;
+  min-width: 30px;
+  text-align: center;
+}
+
+/* Button Group */
+.button-group {
+  margin: 1.5rem 0;
+}
+
+.primary-btn,
+.add-bundle-btn {
+  padding: 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.primary-btn {
+  background: #333;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #555;
+}
+
+/* Bundle Pricing Section */
+.bundle-pricing-section {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.bundle-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.bundle-pricing {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 1.1rem;
+}
+
+.discounted-price {
+  font-weight: bold;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.save-percentage {
+  color: #28a745;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.add-bundle-btn {
+  background: #f5f5f5;
+  color: #333;
+  border: 1px solid #d4d4d4;
+}
+
+.add-bundle-btn:hover {
+  background: #e8e8e8;
+}
+
+/* Bundle Items */
+.bundle-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.bundle-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  background: white;
+}
+
+.bundle-image {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.bundle-details {
+  flex: 1;
+}
+
+.bundle-title {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.bundle-size {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Reward Notice */
+.reward-notice {
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 4px;
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.reward-notice p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Delivery Section */
+.delivery-section,
+.afterpay-section {
+  margin: 1.5rem 0;
+}
+
+.delivery-section h4,
+.afterpay-section h4 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.delivery-info {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.delivery-date {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.afterpay-info {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .product-container {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 2rem;
+  }
+
+  .image-navigation {
+    gap: 0.5rem;
+  }
+
+  .nav-arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 1.2rem;
+  }
+
+  .product-ratings {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .variant-options {
+    flex-direction: column;
+  }
+
+  .payment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .thumbnail-gallery,
+  .brands-gallery {
+    justify-content: center;
+  }
+
+  .umf-scale {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-container {
+    padding: 0.5rem;
+  }
+
+  .product-right h1 {
+    font-size: 1.8rem;
+  }
+
+  .product-ratings h2 {
+    font-size: 1.3rem;
+  }
+
+  .thumbnail,
+  .brand-logo {
+    width: 50px;
+    height: 50px;
+  }
+
+  .image-navigation {
+    flex-direction: column;
+  }
+
+  .nav-arrow {
+    width: 30px;
+    height: 30px;
+  }
+
+  .bundle-pricing {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
